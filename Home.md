@@ -49,12 +49,18 @@ Open and run the sample scenario:
 * Choose _File_ > _Open_ > sample1.imn
 * Press the _start_ button (green arrow)
 * Choose _Widgets_ > _Adjacency_ > _OSPFv2_ > and wait for blue lines (OSPF routing convergence) 
-* double-click n11 (laptop in upper-left) 
-* Type in terminal:  ping 10.0.0.7
+* double-click _n11_ (laptop in upper-left) 
+* Type in terminal:  `ping 10.0.0.7`
 * Drag e.g. n7 in and out of range to start/stop pings.
 
 If the above ping succeeds, your CORE install is good to go. (Note that the Quagga MDR version is required for the MANET routing. If you installed Ubuntu's version of Quagga, try `ping 10.0.6.2` instead.
 
 # More information
 
-External links here.
+We're working on migrating to this wiki from an old [Google Code site](http://code.google.com/p/coreemu/). Here are some other places to look:
+
+1. [NRL CORE project page](http://www.nrl.navy.mil/itd/ncs/products/core) with intro demos, screenshots, and a manual.
+2. [Online Manual](https://downloads.pf.itd.nrl.navy.mil/docs/core/core-html/index.html) for the latest released version.
+3. [core-users](https://pf.itd.nrl.navy.mil/mailman/listinfo/core-users) mailing list for comments and questions, and [core-dev](https://pf.itd.nrl.navy.mil/mailman/listinfo/core-dev) mailing list for bugs, compile errors, and other development issues.
+4. [CORE Blog](http://coreemu.blogspot.com/) for some guides and announcements.
+
