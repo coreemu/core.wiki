@@ -11,7 +11,7 @@ Here are some quick-start instructions for Ubuntu 16.04.
 
 ## Install dependency packages using apt-get
 
-    sudo apt-get install bash bridge-utils ebtables iproute libtk-img python tcl8.5 tk8.5 autoconf automake gcc libev-dev make pkg-config python-dev libreadline-dev imagemagick help2man
+    sudo apt-get install bash bridge-utils ebtables iproute libtk-img python tcl8.5 tk8.5 autoconf automake gcc libev-dev make pkg-config python-dev python-setuptools libreadline-dev imagemagick help2man
 
 Install Quagga with MDR (for MANET routing):
 
@@ -28,7 +28,7 @@ Or just use Ubuntu's version of Quagga (don't try both):
     cd core
     ./bootstrap.sh
     ./configure
-    make -j4
+    make
 
     # this puts the GUI under /usr/local/lib/core
     # Python module under /usr/local/lib/python2.7/dist-packages/
