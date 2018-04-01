@@ -32,7 +32,7 @@ Or just use Ubuntu's version of Quagga (don't try both):
 
     # this puts the GUI under /usr/local/lib/core
     # Python module under /usr/local/lib/python2.7/dist-packages/
-    # binaries under /usr/local/sbin/core-daemon,vnoded,vcmd and /usr/local/bin/core-gui
+    # binaries under /usr/local/bin/core-daemon,vnoded,vcmd and /usr/local/bin/core-gui
     sudo make install
 
 ## Test Your CORE Install
