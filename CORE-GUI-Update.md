@@ -1,4 +1,4 @@
-## CORE GUI (rel/5.3)
+## CORE GUI
 
 Below is a list of the current libraries being used and some other basics. Jung was the best open source library I could find that seemed to fit a lot of what would be needed, unfortunately it is not JavaFX native and must embed it within a SwingNode. The best thing I can find that is JavaFX native is [yFiles](https://www.yworks.com/products/yfiles-for-javafx), but it is not open source. It may be ideal to built out our own native JavaFX component eventually and [this](https://github.com/sirolf2009/fxgraph) library may be worth looking at to leverage as the basis for it.
 
