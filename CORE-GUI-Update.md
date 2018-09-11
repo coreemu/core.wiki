@@ -29,8 +29,8 @@ The API updates would hopefully make it easier to interface with CORE in general
 
 ### Language and libraries being used
 * python 2.7
-* (Flask)[http://flask.pocoo.org/] - framework for building web apps
-* (flask-socketio)[https://flask-socketio.readthedocs.io/en/latest/] - websocket functionality to push message out
+* [flask](http://flask.pocoo.org/) - framework for building web apps
+* [flask-socketio](https://flask-socketio.readthedocs.io/en/latest/) - websocket functionality to push message out
 
 ### Running
 
