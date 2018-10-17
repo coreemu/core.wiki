@@ -35,9 +35,9 @@ core-rest=http://127.0.0.1:5000
 # build jar
 mvn clean jfx:jar
 
-# run
+# run and override configuration for connection, if needed
 cd ./target/jfx/app
-java -jar *.jar
+java -Dcore-rest=http://127.0.0.1:5000 -jar *.jar
 ```
 
 ## CORE Web App REST API
