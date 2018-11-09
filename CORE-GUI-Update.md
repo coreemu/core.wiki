@@ -20,6 +20,28 @@ A native library would eliminate some threading issues and likely be faster and 
 * [Jackson](https://github.com/FasterXML/jackson) - json serialization
 * [socket.io](https://github.com/socketio/socket.io-client-java) - websocket client
 
+### Ubuntu 16 
+
+#### GUI Setup and Run
+
+```bash
+# install needed packages
+sudo apt install openjdk-8-jdk openjfx maven
+
+# clone and switch branches
+git clone https://github.com/coreemu/core.git
+cd core
+git checkout rel/5.3
+cd corefx
+
+# build
+mvn clean jfx:jar
+
+# run
+cd target/jfx/app
+java -Dcore-rest=http://127.0.0.1:5000 -jar *.jar
+```
+
 ### Building and running
 
 Using maven for building and dependency management. Can run from IDE using the main class **com.core.Main**. Or build and run as noted below.
