@@ -20,9 +20,28 @@ A native library would eliminate some threading issues and likely be faster and 
 * [Jackson](https://github.com/FasterXML/jackson) - json serialization
 * [socket.io](https://github.com/socketio/socket.io-client-java) - websocket client
 
-### Ubuntu 16 
+## Setup on Ubuntu 16
 
-#### GUI Setup and Run
+### Install CORE
+
+You need to first [install CORE](http://coreemu.github.io/core/install.html) like normal.
+
+#### Setup REST API
+
+The nest step is to install what is needed for the REST API and run it, this will be using the same python environment you would normally run CORE in.
+
+```bash
+# install dependencies
+pip install flask flask-socketio
+
+# run rest api
+cd $REPO/webapp
+sudo python app.py
+```
+
+#### Setup GUI
+
+Finally setup and run the GUI.
 
 ```bash
 # install needed packages
@@ -40,39 +59,4 @@ mvn clean jfx:jar
 # run
 cd target/jfx/app
 java -Dcore-rest=http://127.0.0.1:5000 -jar *.jar
-```
-
-### Building and running
-
-Using maven for building and dependency management. Can run from IDE using the main class **com.core.Main**. Or build and run as noted below.
-
-There is a configuration file within the projects resources that should be modified to connect to the CORE web app, depending on if you are not running them together locally.
-
-**src/main/resources/config.properties**
-```INI
-core-rest=http://127.0.0.1:5000
-```
-
-```bash
-# build jar
-mvn clean jfx:jar
-
-# run and override configuration for connection, if needed
-cd ./target/jfx/app
-java -Dcore-rest=http://127.0.0.1:5000 -jar *.jar
-```
-
-## CORE Web App REST API
-
-The API updates would hopefully make it easier to interface with CORE in general, beyond helping provide a better way for a new GUI to interface with CORE. Currently the thought is a REST based API with JSON.
-
-### Language and libraries being used
-* python 2.7
-* [flask](http://flask.pocoo.org/) - framework for building web apps
-* [flask-socketio](https://flask-socketio.readthedocs.io/en/latest/) - websocket functionality to push message out
-
-### Running
-
-```bash
-sudo python app.py
 ```
