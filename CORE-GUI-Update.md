@@ -28,6 +28,8 @@ You need to first [install CORE](http://coreemu.github.io/core/install.html) lik
 
 #### Setup REST API
 
+> **NOTE: the address below can be for an external interface, but you will be exposing root access through the API**
+
 The nest step is to install what is needed for the REST API and run it, this will be using the same python environment you would normally run CORE in.
 
 ```bash
@@ -36,7 +38,7 @@ pip install flask flask-socketio
 
 # run rest api
 cd $REPO/webapp
-sudo python app.py
+sudo python app.py 127.0.0.1
 ```
 
 #### Setup GUI
@@ -58,5 +60,5 @@ mvn clean jfx:jar
 
 # run
 cd target/jfx/app
-java -Dcore-rest=http://127.0.0.1:5000 -jar *.jar
+java -DcoreAddress=127.0.0.1 -jar *.jar
 ```
