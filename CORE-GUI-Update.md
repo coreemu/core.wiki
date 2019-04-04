@@ -34,6 +34,10 @@ The nest step is to install what is needed for the REST API and run it, this wil
 
 ```bash
 # install dependencies
+#ubuntu
+sudo apt install python-pip
+#centos
+sudo yum install python-pip
 pip install flask flask-socketio
 
 # run rest api
