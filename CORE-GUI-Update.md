@@ -56,7 +56,7 @@ sudo apt install openjdk-8-jdk openjfx maven
 # clone and switch branches
 git clone https://github.com/coreemu/core.git
 cd core
-git checkout rel/5.3
+git checkout develop
 cd corefx
 
 # build
