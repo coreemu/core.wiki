@@ -1,6 +1,7 @@
 # Overview
 
-What's available is very Alpha and to play with what exists for now, you would need to run the CORE web app first, then you can run the new GUI to connect to it using the supplied configuration.
+What's available is very Alpha and to play with what exists for now, you would need to install and use CORE with
+its gRPC API, currently available on the develop branch.
 
 ## CORE GUI
 
@@ -24,26 +25,7 @@ A native library would eliminate some threading issues and likely be faster and 
 
 ### Install CORE
 
-You need to first [install CORE](http://coreemu.github.io/core/install.html) like normal.
-
-#### Setup REST API
-
-> **NOTE: the address below can be for an external interface, but you will be exposing root access through the API**
-
-The nest step is to install what is needed for the REST API and run it, this will be using the same python environment you would normally run CORE in.
-
-```bash
-# install dependencies
-#ubuntu
-sudo apt install python-pip
-#centos
-sudo yum install python-pip
-pip install flask flask-socketio
-
-# run rest api
-cd $REPO/webapp
-sudo python app.py 127.0.0.1
-```
+You need to first [install CORE](http://coreemu.github.io/core/install.html) like normal from the develop branch.
 
 #### Setup GUI
 
@@ -66,3 +48,13 @@ mvn clean jfx:jar
 cd target/jfx/app
 java -DcoreAddress=127.0.0.1 -jar *.jar
 ```
+
+# Run core-daemon  in gRPC mode
+
+```shell
+sudo core-daemon --grpc
+```
+
+# Leverage grpc client for convenience
+
+The grpc client is available at core.api.grpc.client.CoreGrpcClient.
