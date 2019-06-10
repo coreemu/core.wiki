@@ -55,6 +55,6 @@ java -DcoreAddress=127.0.0.1 -jar *.jar
 sudo core-daemon --grpc
 ```
 
-# Leverage grpc client for convenience
+# Leverage gRPC client for convenience
 
 The grpc client is available at core.api.grpc.client.CoreGrpcClient.
