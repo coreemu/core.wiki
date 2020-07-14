@@ -1,6 +1,6 @@
 # Overview
 
-In CORE 6.6.0 a lot of refactoring was done within the code base to try and get to consistent and more concise names being used. Most changes are in relation to names relation to nodes and interfaces.
+In CORE 7.0.0 a lot of refactoring was done within the code base to try and get to consistent and more concise names being used. Most changes are in relation to names relation to nodes and interfaces.
 
 ## Python Changes
 Changes that will likely impact someone writing python code to control CORE.
